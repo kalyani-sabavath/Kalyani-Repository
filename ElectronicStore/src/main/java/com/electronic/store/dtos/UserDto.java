@@ -34,6 +34,7 @@ public class UserDto {
 	private String email;
 
     @NotBlank(message="Password is required")
+    @Size(min = 8, message = "Password must be at least 8 characters")
 	private String password;
 	
     @Size(min=4,max=6,message="Invalid Gender !!")
